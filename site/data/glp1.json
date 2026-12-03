@@ -1,6 +1,33 @@
 {
  "registry_scan": [
   {
+   "nct_id": "NCT06547918",
+   "title": "SmartAdjust 2.0 System With Type 1 and Type 2 Diabetes",
+   "acronym": null,
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Insulet Corporation",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Diabetes Mellitus"
+   ],
+   "enrollment": 49,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2024-07-18",
+   "primary_completion": "2025-09-08",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2025-09-08",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-12-03",
+   "has_results": true,
+   "url": "https://clinicaltrials.gov/study/NCT06547918",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT06762314",
    "title": "Efficacy and Safety of Empagliflozin or Semaglutide in Overweight/Obese Patients With Type 1 Diabetes",
    "acronym": null,
@@ -25,33 +52,6 @@
    "last_update": "2026-11-27",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06762314",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07951658",
-   "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
-   "acronym": null,
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Type I"
-   ],
-   "enrollment": 12,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-09-27",
-   "primary_completion": "2028-10",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-10",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-20",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07951658",
    "tracked": false
   },
   {
@@ -81,6 +81,33 @@
    "last_update": "2026-11-20",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07061574",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07951658",
+   "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
+   "acronym": null,
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Type I"
+   ],
+   "enrollment": 12,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-09-27",
+   "primary_completion": "2028-10",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-10",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-20",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07951658",
    "tracked": false
   },
   {
@@ -165,33 +192,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07929207",
-   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
-   "acronym": null,
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Mellitus ( Type 1 and Type 2)",
-    "Respiratory Aspiration",
-    "Gastroparesis"
-   ],
-   "enrollment": 130,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-12-15",
-   "primary_completion": "2027-06-30",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-06-30",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-16",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07929207",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06588504",
    "title": "Research Study in Japan to Compare Dasiglucagon With Glucagon in Treating Very Low Levels of Blood Sugar in Asian Adults With Type 1 Diabetes and Testing of Dasiglucagon for the Same Condition in Japanese Adolescents",
    "acronym": null,
@@ -216,6 +216,33 @@
    "last_update": "2026-11-16",
    "has_results": true,
    "url": "https://clinicaltrials.gov/study/NCT06588504",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07929207",
+   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [],
+   "phase_grade": null,
+   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Mellitus ( Type 1 and Type 2)",
+    "Respiratory Aspiration",
+    "Gastroparesis"
+   ],
+   "enrollment": 130,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-12-15",
+   "primary_completion": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-06-30",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-16",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07929207",
    "tracked": false
   },
   {
@@ -604,6 +631,33 @@
    "tracked": true
   },
   {
+   "nct_id": "NCT07087795",
+   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "Novo Nordisk A/S",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "enrollment": 96,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2025-07-01",
+   "primary_completion": "2026-09-12",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2026-09-25",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-08-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07087795",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT06422494",
    "title": "The Role of the Adrenergic System in Hypoglycaemia Induced Inflammatory Response in People With Type 1 Diabetes and People Without Type 1 Diabetes-RAID-II",
    "acronym": "RAID-II",
@@ -629,33 +683,6 @@
    "last_update": "2026-08-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06422494",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07087795",
-   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "Novo Nordisk A/S",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Diabetes Mellitus, Type 1"
-   ],
-   "enrollment": 96,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2025-07-01",
-   "primary_completion": "2026-09-12",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2026-09-25",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-08-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07087795",
    "tracked": false
   },
   {
@@ -797,33 +824,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT05536232",
-   "title": "Residual Insulin Secretion in Patients With Type 1 Diabetes Under a Low Carbohydrate Diet or a Ketogenic Diet",
-   "acronym": "KetoDiab",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Assistance Publique - Hôpitaux de Paris",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type1 Diabetes"
-   ],
-   "enrollment": 30,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2022-10-17",
-   "primary_completion": "2026-01-13",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-01-13",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-07-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT05536232",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT05949281",
    "title": "Repurposing Colchicine for Reduction of Residual Inflammatory Risk in Type 1 Diabetes",
    "acronym": "REC1TE",
@@ -850,6 +850,33 @@
    "last_update": "2026-07-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT05949281",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT05536232",
+   "title": "Residual Insulin Secretion in Patients With Type 1 Diabetes Under a Low Carbohydrate Diet or a Ketogenic Diet",
+   "acronym": "KetoDiab",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Assistance Publique - Hôpitaux de Paris",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type1 Diabetes"
+   ],
+   "enrollment": 30,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2022-10-17",
+   "primary_completion": "2026-01-13",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-01-13",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-07-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT05536232",
    "tracked": false
   },
   {
@@ -1189,33 +1216,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT05762107",
-   "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
-   "acronym": "ZONE",
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 2"
-   ],
-   "phase_grade": "phase2",
-   "sponsor": "Zucara Therapeutics Inc.",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Type 1 Diabetes Mellitus With Hypoglycemia"
-   ],
-   "enrollment": 186,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2023-07-28",
-   "primary_completion": "2026-12",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-05",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-04-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT05762107",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06881472",
    "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
    "acronym": "GIPALANIN",
@@ -1267,6 +1267,33 @@
    "last_update": "2026-04-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07373236",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT05762107",
+   "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
+   "acronym": "ZONE",
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 2"
+   ],
+   "phase_grade": "phase2",
+   "sponsor": "Zucara Therapeutics Inc.",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Type 1 Diabetes Mellitus With Hypoglycemia"
+   ],
+   "enrollment": 186,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2023-07-28",
+   "primary_completion": "2026-12",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-05",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-04-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT05762107",
    "tracked": false
   },
   {
@@ -1739,32 +1766,6 @@
    "last_update": "2025-12-23",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07247734",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT05616273",
-   "title": "Stimulated Glucagon as a Biomarker of Hypoglycemic Risk in Type 1 Diabetes",
-   "acronym": "MUGGLE",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "University of Exeter",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes",
-    "Hypoglycemia"
-   ],
-   "enrollment": 62,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2023-05-03",
-   "primary_completion": "2025-01-28",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2025-09-30",
-   "completion_type": "ACTUAL",
-   "last_update": "2025-12-19",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT05616273",
    "tracked": false
   }
  ],
