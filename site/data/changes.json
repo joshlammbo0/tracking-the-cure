@@ -1,6 +1,23 @@
 {
  "changes": [
   {
+   "date": "2026-12-04",
+   "nct_id": "NCT06239636",
+   "kind": "date",
+   "from": "2025-05",
+   "to": "2025-02-09",
+   "slip_days": -111,
+   "title": "First-in-human Safety Study of Hypoimmune Pancreatic Islet Transplantation in Adult Subjects With Type 1 Diabetes"
+  },
+  {
+   "date": "2026-12-04",
+   "nct_id": "NCT06239636",
+   "kind": "status",
+   "from": "RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING",
+   "title": "First-in-human Safety Study of Hypoimmune Pancreatic Islet Transplantation in Adult Subjects With Type 1 Diabetes"
+  },
+  {
    "date": "2026-11-10",
    "nct_id": "NCT06791291",
    "kind": "status",
