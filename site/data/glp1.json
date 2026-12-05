@@ -1939,6 +1939,18 @@
   ],
   "safety": [
    {
+    "pmid": "43137666",
+    "title": "Management of Type 2 Diabetes in High-Altitude Mountaineers, Trekkers and Pilgrims: A Narrative Review",
+    "journal": "Curr Diab Rep",
+    "pubdate": "2026 Dec 4",
+    "sortdate": "2026-12-04",
+    "authors": "Banerjee M, Nanda R, Mondal S et al.",
+    "is_rct": false,
+    "is_review": true,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137666/",
+    "doi": "10.1007/s11892-026-01650-5"
+   },
+   {
     "pmid": "42969666",
     "title": "GLP-1 Receptor Agonists versus Empagliflozin or Dapagliflozin in the MASLD-Heart Failure Phenotype: An Exploratory Propensity-Matched Cohort Study",
     "journal": "Balkan Med J",
@@ -2021,18 +2033,6 @@
     "is_review": false,
     "url": "https://pubmed.ncbi.nlm.nih.gov/42991001/",
     "doi": "10.3389/fendo.2026.1995854"
-   },
-   {
-    "pmid": "42895615",
-    "title": "Antidiabetic medications in the pipeline",
-    "journal": "Hormones (Athens)",
-    "pubdate": "2026 Oct 19",
-    "sortdate": "2026-10-19",
-    "authors": "Efstathiadou ZA, Gogakos AI, Divaris E et al.",
-    "is_rct": false,
-    "is_review": true,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42895615/",
-    "doi": "10.1007/s42000-026-00780-5"
    }
   ]
  },
