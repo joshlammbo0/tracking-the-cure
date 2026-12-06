@@ -2308,6 +2308,18 @@
     "doi": "10.1016/j.bioactmat.2026.07.057"
    },
    {
+    "pmid": "43141737",
+    "title": "Developing structurally stable, anti-fibrotic, fibrous core-shell islet encapsulation devices with no limitation in length for treating type 1 diabetes",
+    "journal": "Mater Today Bio",
+    "pubdate": "2026 Dec",
+    "sortdate": "2026-11-19",
+    "authors": "Wang Y, Xie H, Fang C et al.",
+    "is_rct": false,
+    "is_review": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141737/",
+    "doi": "10.1016/j.mtbio.2026.103848"
+   },
+   {
     "pmid": "42750143",
     "title": "Engineering Immune-Protective Stem Cell-Derived β-Cell Grafts for Type 1 Diabetes: Encapsulation Technologies and the Emerging Graft Ecosystem",
     "journal": "Artif Organs",
@@ -2354,18 +2366,6 @@
     "is_review": true,
     "url": "https://pubmed.ncbi.nlm.nih.gov/43080634/",
     "doi": "10.3389/fgeed.2026.1973177"
-   },
-   {
-    "pmid": "42966570",
-    "title": "Graft-localized immunomodulation with rapamycin-eluting poly(lactic-co-glycolic acid) microparticles promotes murine islet allograft survival and induces operational tolerance",
-    "journal": "Am J Transplant",
-    "pubdate": "2026 Oct 31",
-    "sortdate": "2026-10-31",
-    "authors": "Wong J, Kuppan P, Cuesta-Gomez N et al.",
-    "is_rct": false,
-    "is_review": false,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42966570/",
-    "doi": "10.1016/j.ajt.2026.10.025"
    }
   ],
   "immune": [
