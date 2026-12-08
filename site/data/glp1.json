@@ -192,33 +192,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07929207",
-   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
-   "acronym": null,
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Mellitus ( Type 1 and Type 2)",
-    "Respiratory Aspiration",
-    "Gastroparesis"
-   ],
-   "enrollment": 130,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-12-15",
-   "primary_completion": "2027-06-30",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-06-30",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-16",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07929207",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06588504",
    "title": "Research Study in Japan to Compare Dasiglucagon With Glucagon in Treating Very Low Levels of Blood Sugar in Asian Adults With Type 1 Diabetes and Testing of Dasiglucagon for the Same Condition in Japanese Adolescents",
    "acronym": null,
@@ -243,6 +216,33 @@
    "last_update": "2026-11-16",
    "has_results": true,
    "url": "https://clinicaltrials.gov/study/NCT06588504",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07929207",
+   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [],
+   "phase_grade": null,
+   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Mellitus ( Type 1 and Type 2)",
+    "Respiratory Aspiration",
+    "Gastroparesis"
+   ],
+   "enrollment": 130,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-12-15",
+   "primary_completion": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-06-30",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-16",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07929207",
    "tracked": false
   },
   {
@@ -631,6 +631,33 @@
    "tracked": true
   },
   {
+   "nct_id": "NCT07427251",
+   "title": "The Postprandial Hypo-Avoid Study",
+   "acronym": null,
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 4"
+   ],
+   "phase_grade": "approved",
+   "sponsor": "Steno Diabetes Center Copenhagen",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "enrollment": 18,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-04-27",
+   "primary_completion": "2027-05-01",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-05-01",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-08-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07427251",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT07087795",
    "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
    "acronym": null,
@@ -683,33 +710,6 @@
    "last_update": "2026-08-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06422494",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07427251",
-   "title": "The Postprandial Hypo-Avoid Study",
-   "acronym": null,
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 4"
-   ],
-   "phase_grade": "approved",
-   "sponsor": "Steno Diabetes Center Copenhagen",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes Mellitus"
-   ],
-   "enrollment": 18,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-04-27",
-   "primary_completion": "2027-05-01",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-05-01",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-08-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07427251",
    "tracked": false
   },
   {
@@ -1018,6 +1018,33 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT07614412",
+   "title": "SHIELD-T1D: Shingrix and GLP-1 Agonist for Beta-Cell Preservation in Recent-Onset Type 1 Diabetes.",
+   "acronym": "SHIELD-T1D",
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 2"
+   ],
+   "phase_grade": "phase2",
+   "sponsor": "Ministry of Health, Saudi Arabia",
+   "sponsor_class": "OTHER_GOV",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "enrollment": 240,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2027-01-01",
+   "primary_completion": "2028-01-31",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-12-31",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-05-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07614412",
+   "tracked": true
+  },
+  {
    "nct_id": "NCT03899402",
    "title": "Triple Therapy in T1DM",
    "acronym": null,
@@ -1043,33 +1070,6 @@
    "last_update": "2026-05-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT03899402",
-   "tracked": true
-  },
-  {
-   "nct_id": "NCT07614412",
-   "title": "SHIELD-T1D: Shingrix and GLP-1 Agonist for Beta-Cell Preservation in Recent-Onset Type 1 Diabetes.",
-   "acronym": "SHIELD-T1D",
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 2"
-   ],
-   "phase_grade": "phase2",
-   "sponsor": "Ministry of Health, Saudi Arabia",
-   "sponsor_class": "OTHER_GOV",
-   "conditions": [
-    "Type 1 Diabetes Mellitus"
-   ],
-   "enrollment": 240,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2027-01-01",
-   "primary_completion": "2028-01-31",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-12-31",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-05-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07614412",
    "tracked": true
   },
   {
@@ -1216,33 +1216,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT06881472",
-   "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
-   "acronym": "GIPALANIN",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Asger Lund, MD",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes"
-   ],
-   "enrollment": 10,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2025-01-01",
-   "primary_completion": "2026-01-16",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-01-16",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-04-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06881472",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT05762107",
    "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
    "acronym": "ZONE",
@@ -1267,6 +1240,33 @@
    "last_update": "2026-04-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT05762107",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT06881472",
+   "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
+   "acronym": "GIPALANIN",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Asger Lund, MD",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes"
+   ],
+   "enrollment": 10,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2025-01-01",
+   "primary_completion": "2026-01-16",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-01-16",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-04-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT06881472",
    "tracked": false
   },
   {
@@ -1487,6 +1487,34 @@
    "tracked": true
   },
   {
+   "nct_id": "NCT06470295",
+   "title": "Effect of C-peptide on Hypoglycemic Counterregulation",
+   "acronym": null,
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Early Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "University of Cincinnati",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Hypoglycemia",
+    "Type 1 Diabetes"
+   ],
+   "enrollment": 38,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2024-06-01",
+   "primary_completion": "2027-06-01",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-01-01",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-02-17",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT06470295",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT06962280",
    "title": "A Long-Term Study of Tirzepatide (LY3298176) in Adults With Type 1 Diabetes and Obesity or Overweight",
    "acronym": "SURPASS-T1D-2",
@@ -1514,34 +1542,6 @@
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06962280",
    "tracked": true
-  },
-  {
-   "nct_id": "NCT06470295",
-   "title": "Effect of C-peptide on Hypoglycemic Counterregulation",
-   "acronym": null,
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Early Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "University of Cincinnati",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Hypoglycemia",
-    "Type 1 Diabetes"
-   ],
-   "enrollment": 38,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2024-06-01",
-   "primary_completion": "2027-06-01",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-01-01",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-02-17",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06470295",
-   "tracked": false
   },
   {
    "nct_id": "NCT07270172",
@@ -1657,33 +1657,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07341243",
-   "title": "Exercising in Hot Conditions: How Does it Effect Blood Glucose in People With T1D",
-   "acronym": "T1D-Heat",
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Liverpool John Moores University",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes (T1D)"
-   ],
-   "enrollment": 38,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2025-11-01",
-   "primary_completion": "2026-11-01",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2026-11-01",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-01-14",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07341243",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06904846",
    "title": "To Evaluate the Change in Glucose Parameters in Adult Patients With Type 1 or Type 2 Diabetes From Europe Using the iCan o3 CGM System for 60 Days Period",
    "acronym": "DETECT",
@@ -1709,6 +1682,33 @@
    "last_update": "2026-01-14",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06904846",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07341243",
+   "title": "Exercising in Hot Conditions: How Does it Effect Blood Glucose in People With T1D",
+   "acronym": "T1D-Heat",
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Liverpool John Moores University",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes (T1D)"
+   ],
+   "enrollment": 38,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2025-11-01",
+   "primary_completion": "2026-11-01",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2026-11-01",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-01-14",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07341243",
    "tracked": false
   },
   {
