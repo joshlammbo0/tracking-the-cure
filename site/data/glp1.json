@@ -1216,6 +1216,33 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT07373236",
+   "title": "The Effect of Endogenous GLP-1 on Glucagon Secretion in Type 1 Diabetes",
+   "acronym": "EX-HYPO",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Asger Lund, MD",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes"
+   ],
+   "enrollment": 12,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2026-01-23",
+   "primary_completion": "2026-04-09",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-04-09",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-04-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07373236",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT05762107",
    "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
    "acronym": "ZONE",
@@ -1267,33 +1294,6 @@
    "last_update": "2026-04-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06881472",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07373236",
-   "title": "The Effect of Endogenous GLP-1 on Glucagon Secretion in Type 1 Diabetes",
-   "acronym": "EX-HYPO",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Asger Lund, MD",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes"
-   ],
-   "enrollment": 12,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2026-01-23",
-   "primary_completion": "2026-04-09",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-04-09",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-04-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07373236",
    "tracked": false
   },
   {
