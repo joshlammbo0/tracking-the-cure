@@ -55,6 +55,33 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT07951658",
+   "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
+   "acronym": null,
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Type I"
+   ],
+   "enrollment": 12,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-09-27",
+   "primary_completion": "2028-10",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-10",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-20",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07951658",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT07061574",
    "title": "A Randomized Phase 1/2 Trial of Low Dose Anti-thymocyte Globulin (ATG) With Subsequent Adalimumab or Verapamil in New Onset Type 1 Diabetes",
    "acronym": "WAVE T1D",
@@ -81,33 +108,6 @@
    "last_update": "2026-11-20",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07061574",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07951658",
-   "title": "Study to Evaluate the Dose-Dependent Effect of Tirzepatide on Gastric Emptying in Adult Patients With Type 1 Diabetes",
-   "acronym": null,
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Type I"
-   ],
-   "enrollment": 12,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-09-27",
-   "primary_completion": "2028-10",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-10",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-20",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07951658",
    "tracked": false
   },
   {
@@ -192,33 +192,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07929207",
-   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
-   "acronym": null,
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Mellitus ( Type 1 and Type 2)",
-    "Respiratory Aspiration",
-    "Gastroparesis"
-   ],
-   "enrollment": 130,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-12-15",
-   "primary_completion": "2027-06-30",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-06-30",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-16",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07929207",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06588504",
    "title": "Research Study in Japan to Compare Dasiglucagon With Glucagon in Treating Very Low Levels of Blood Sugar in Asian Adults With Type 1 Diabetes and Testing of Dasiglucagon for the Same Condition in Japanese Adolescents",
    "acronym": null,
@@ -243,6 +216,33 @@
    "last_update": "2026-11-16",
    "has_results": true,
    "url": "https://clinicaltrials.gov/study/NCT06588504",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07929207",
+   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [],
+   "phase_grade": null,
+   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Mellitus ( Type 1 and Type 2)",
+    "Respiratory Aspiration",
+    "Gastroparesis"
+   ],
+   "enrollment": 130,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-12-15",
+   "primary_completion": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-06-30",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-16",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07929207",
    "tracked": false
   },
   {
@@ -631,31 +631,30 @@
    "tracked": true
   },
   {
-   "nct_id": "NCT06422494",
-   "title": "The Role of the Adrenergic System in Hypoglycaemia Induced Inflammatory Response in People With Type 1 Diabetes and People Without Type 1 Diabetes-RAID-II",
-   "acronym": "RAID-II",
-   "status": "COMPLETED",
+   "nct_id": "NCT07427251",
+   "title": "The Postprandial Hypo-Avoid Study",
+   "acronym": null,
+   "status": "RECRUITING",
    "why_stopped": null,
    "phases": [
-    "N/A"
+    "Phase 4"
    ],
-   "phase_grade": null,
-   "sponsor": "Radboud University Medical Center",
+   "phase_grade": "approved",
+   "sponsor": "Steno Diabetes Center Copenhagen",
    "sponsor_class": "OTHER",
    "conditions": [
-    "Diabetes Mellitus, Type 1",
-    "Inflammation"
+    "Type 1 Diabetes Mellitus"
    ],
-   "enrollment": 24,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2025-09-28",
-   "primary_completion": "2025-09-28",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2025-09-28",
-   "completion_type": "ACTUAL",
+   "enrollment": 18,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-04-27",
+   "primary_completion": "2027-05-01",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-05-01",
+   "completion_type": "ESTIMATED",
    "last_update": "2026-08-13",
    "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06422494",
+   "url": "https://clinicaltrials.gov/study/NCT07427251",
    "tracked": false
   },
   {
@@ -686,30 +685,31 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07427251",
-   "title": "The Postprandial Hypo-Avoid Study",
-   "acronym": null,
-   "status": "RECRUITING",
+   "nct_id": "NCT06422494",
+   "title": "The Role of the Adrenergic System in Hypoglycaemia Induced Inflammatory Response in People With Type 1 Diabetes and People Without Type 1 Diabetes-RAID-II",
+   "acronym": "RAID-II",
+   "status": "COMPLETED",
    "why_stopped": null,
    "phases": [
-    "Phase 4"
+    "N/A"
    ],
-   "phase_grade": "approved",
-   "sponsor": "Steno Diabetes Center Copenhagen",
+   "phase_grade": null,
+   "sponsor": "Radboud University Medical Center",
    "sponsor_class": "OTHER",
    "conditions": [
-    "Type 1 Diabetes Mellitus"
+    "Diabetes Mellitus, Type 1",
+    "Inflammation"
    ],
-   "enrollment": 18,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-04-27",
-   "primary_completion": "2027-05-01",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-05-01",
-   "completion_type": "ESTIMATED",
+   "enrollment": 24,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2025-09-28",
+   "primary_completion": "2025-09-28",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2025-09-28",
+   "completion_type": "ACTUAL",
    "last_update": "2026-08-13",
    "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07427251",
+   "url": "https://clinicaltrials.gov/study/NCT06422494",
    "tracked": false
   },
   {
@@ -1216,33 +1216,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT05762107",
-   "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
-   "acronym": "ZONE",
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 2"
-   ],
-   "phase_grade": "phase2",
-   "sponsor": "Zucara Therapeutics Inc.",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Type 1 Diabetes Mellitus With Hypoglycemia"
-   ],
-   "enrollment": 186,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2023-07-28",
-   "primary_completion": "2026-12",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-05",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-04-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT05762107",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06881472",
    "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
    "acronym": "GIPALANIN",
@@ -1294,6 +1267,33 @@
    "last_update": "2026-04-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07373236",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT05762107",
+   "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
+   "acronym": "ZONE",
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 2"
+   ],
+   "phase_grade": "phase2",
+   "sponsor": "Zucara Therapeutics Inc.",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Type 1 Diabetes Mellitus With Hypoglycemia"
+   ],
+   "enrollment": 186,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2023-07-28",
+   "primary_completion": "2026-12",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-05",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-04-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT05762107",
    "tracked": false
   },
   {
@@ -1487,6 +1487,34 @@
    "tracked": true
   },
   {
+   "nct_id": "NCT06470295",
+   "title": "Effect of C-peptide on Hypoglycemic Counterregulation",
+   "acronym": null,
+   "status": "RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Early Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "University of Cincinnati",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Hypoglycemia",
+    "Type 1 Diabetes"
+   ],
+   "enrollment": 38,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2024-06-01",
+   "primary_completion": "2027-06-01",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-01-01",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-02-17",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT06470295",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT06962280",
    "title": "A Long-Term Study of Tirzepatide (LY3298176) in Adults With Type 1 Diabetes and Obesity or Overweight",
    "acronym": "SURPASS-T1D-2",
@@ -1514,34 +1542,6 @@
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06962280",
    "tracked": true
-  },
-  {
-   "nct_id": "NCT06470295",
-   "title": "Effect of C-peptide on Hypoglycemic Counterregulation",
-   "acronym": null,
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Early Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "University of Cincinnati",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Hypoglycemia",
-    "Type 1 Diabetes"
-   ],
-   "enrollment": 38,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2024-06-01",
-   "primary_completion": "2027-06-01",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-01-01",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-02-17",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06470295",
-   "tracked": false
   },
   {
    "nct_id": "NCT07270172",
