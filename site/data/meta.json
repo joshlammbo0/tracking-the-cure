@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-12T04:19:22Z",
+ "built_at": "2026-12-13T03:00:59Z",
  "offline_build": false,
  "counts": {
   "programs": 22,
@@ -13,202 +13,202 @@
   "ClinicalTrials.gov": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:18:38.866678Z"
+   "at": "2026-12-13T03:00:12.213567Z"
   },
   "Source link check": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:18:38.867737Z"
+   "at": "2026-12-13T03:00:12.214819Z"
   },
   "PubMed (cure literature)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:18:42.892503Z"
+   "at": "2026-12-13T03:00:17.278307Z"
   },
   "Google News RSS (headlines)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:04.564980Z"
+   "at": "2026-12-13T03:00:38.248546Z"
   },
   "ClinicalTrials.gov (GLP-1 scan)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:04.831038Z"
+   "at": "2026-12-13T03:00:38.642212Z"
   },
   "PubMed (GLP-1 in T1D)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:07.789246Z"
+   "at": "2026-12-13T03:00:42.074614Z"
   },
   "openFDA drug labels": {
    "ok": false,
    "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22Zepbound%22&limit=1&sort=effective_time%3Adesc",
-   "at": "2026-12-12T04:19:09.712182Z"
+   "at": "2026-12-13T03:00:43.897728Z"
   },
   "openFDA device decisions": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:10.595508Z"
+   "at": "2026-12-13T03:00:44.757427Z"
   },
   "Market data: DXCM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:11.528448Z"
+   "at": "2026-12-13T03:00:45.831243Z"
   },
   "SEC EDGAR: DXCM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:12.018239Z"
+   "at": "2026-12-13T03:00:46.368172Z"
   },
   "Market data: PODD": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:12.566636Z"
+   "at": "2026-12-13T03:00:47.011302Z"
   },
   "SEC EDGAR: PODD": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:12.646705Z"
+   "at": "2026-12-13T03:00:47.064683Z"
   },
   "Market data: TNDM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:13.389036Z"
+   "at": "2026-12-13T03:00:47.704769Z"
   },
   "SEC EDGAR: TNDM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:13.408792Z"
+   "at": "2026-12-13T03:00:47.773977Z"
   },
   "Market data: BBNX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:13.937546Z"
+   "at": "2026-12-13T03:00:48.416043Z"
   },
   "SEC EDGAR: BBNX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:14.049883Z"
+   "at": "2026-12-13T03:00:48.446895Z"
   },
   "Market data: MMED": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:14.621544Z"
+   "at": "2026-12-13T03:00:49.100509Z"
   },
   "SEC EDGAR: MMED": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:14.653319Z"
+   "at": "2026-12-13T03:00:49.199106Z"
   },
   "Market data: SENS": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:15.177384Z"
+   "at": "2026-12-13T03:00:49.838980Z"
   },
   "SEC EDGAR: SENS": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:15.260065Z"
+   "at": "2026-12-13T03:00:49.876348Z"
   },
   "Market data: EMBC": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:16.010166Z"
+   "at": "2026-12-13T03:00:50.633771Z"
   },
   "SEC EDGAR: EMBC": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:16.057731Z"
+   "at": "2026-12-13T03:00:50.732164Z"
   },
   "Market data: ABT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:16.677633Z"
+   "at": "2026-12-13T03:00:51.506982Z"
   },
   "SEC EDGAR: ABT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:16.696193Z"
+   "at": "2026-12-13T03:00:51.543173Z"
   },
   "Market data: MDT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:17.326166Z"
+   "at": "2026-12-13T03:00:52.281797Z"
   },
   "SEC EDGAR: MDT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:17.370641Z"
+   "at": "2026-12-13T03:00:52.326664Z"
   },
   "Market data: LLY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:18.002190Z"
+   "at": "2026-12-13T03:00:53.074872Z"
   },
   "SEC EDGAR: LLY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:18.020723Z"
+   "at": "2026-12-13T03:00:53.126165Z"
   },
   "Market data: NVO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:18.748640Z"
+   "at": "2026-12-13T03:00:54.139909Z"
   },
   "SEC EDGAR: NVO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:18.815264Z"
+   "at": "2026-12-13T03:00:54.179427Z"
   },
   "Market data: SNY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:19.577795Z"
+   "at": "2026-12-13T03:00:55.145204Z"
   },
   "SEC EDGAR: SNY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:19.614817Z"
+   "at": "2026-12-13T03:00:55.188901Z"
   },
   "Market data: VRTX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:20.183135Z"
+   "at": "2026-12-13T03:00:55.879192Z"
   },
   "SEC EDGAR: VRTX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:20.204977Z"
+   "at": "2026-12-13T03:00:55.915206Z"
   },
   "Market data: SANA": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:20.729221Z"
+   "at": "2026-12-13T03:00:56.566492Z"
   },
   "SEC EDGAR: SANA": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:20.760795Z"
+   "at": "2026-12-13T03:00:56.615757Z"
   },
   "Market data: CRSP": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:21.266887Z"
+   "at": "2026-12-13T03:00:57.267970Z"
   },
   "SEC EDGAR: CRSP": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:21.293893Z"
+   "at": "2026-12-13T03:00:57.306148Z"
   },
   "Market data: DMYD-B.ST": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:21.955778Z"
+   "at": "2026-12-13T03:00:58.177844Z"
   },
   "Market data: SVA.TO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-12T04:19:22.591788Z"
+   "at": "2026-12-13T03:00:59.045127Z"
   }
  },
  "links": {
