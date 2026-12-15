@@ -302,6 +302,16 @@
  ],
  "fda_feed": [
   {
+   "number": "K263917",
+   "kind": "510(k)",
+   "date": "2026-12-02",
+   "device": "iLet Dosing Decision Software",
+   "applicant": "Beta Bionics",
+   "product_code": "QJI",
+   "code_label": "Interoperable automated glycemic controller (AID algorithm)",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263917"
+  },
+  {
    "number": "K262992",
    "kind": "510(k)",
    "date": "2026-11-13",
@@ -362,16 +372,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261896"
   },
   {
-   "number": "K260001",
-   "kind": "510(k)",
-   "date": "2026-09-11",
-   "device": "Mint ACE Pump",
-   "applicant": "Beta Bionics, Inc.",
-   "product_code": "QFG",
-   "code_label": "Alternate controller enabled (ACE) insulin pump",
-   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260001"
-  },
-  {
    "number": "K262763",
    "kind": "510(k)",
    "date": "2026-09-11",
@@ -380,6 +380,16 @@
    "product_code": "QJI",
    "code_label": "Interoperable automated glycemic controller (AID algorithm)",
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262763"
+  },
+  {
+   "number": "K260001",
+   "kind": "510(k)",
+   "date": "2026-09-11",
+   "device": "Mint ACE Pump",
+   "applicant": "Beta Bionics, Inc.",
+   "product_code": "QFG",
+   "code_label": "Alternate controller enabled (ACE) insulin pump",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260001"
   },
   {
    "number": "K260062",
@@ -452,15 +462,15 @@
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260935"
   },
   {
-   "number": "P250012/S008",
+   "number": "P160007/S060",
    "kind": "PMA supplement",
    "date": "2026-06-12",
-   "device": "Simplera Sync Sensor",
-   "applicant": "Medtronic Minimed, Inc.",
-   "product_code": "SFI",
-   "code_label": "CGM sensor (PMA)",
+   "device": "Simplera system",
+   "applicant": "Medtronic Minimed",
+   "product_code": "MDS",
+   "code_label": "CGM (PMA)",
    "note": "Change Design/Components/Specifications/Material",
-   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250012"
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160007"
   },
   {
    "number": "P160017/S135",
@@ -474,15 +484,15 @@
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160017"
   },
   {
-   "number": "P160007/S060",
+   "number": "P250012/S008",
    "kind": "PMA supplement",
    "date": "2026-06-12",
-   "device": "Simplera system",
-   "applicant": "Medtronic Minimed",
-   "product_code": "MDS",
-   "code_label": "CGM (PMA)",
+   "device": "Simplera Sync Sensor",
+   "applicant": "Medtronic Minimed, Inc.",
+   "product_code": "SFI",
+   "code_label": "CGM sensor (PMA)",
    "note": "Change Design/Components/Specifications/Material",
-   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160007"
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250012"
   },
   {
    "number": "K261402",
@@ -535,16 +545,6 @@
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253743"
   },
   {
-   "number": "K253701",
-   "kind": "510(k)",
-   "date": "2026-02-03",
-   "device": "SmartGuard Technology; Predictive Low Glucose Technology",
-   "applicant": "Medtronic Minimed",
-   "product_code": "QJI",
-   "code_label": "Interoperable automated glycemic controller (AID algorithm)",
-   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253701"
-  },
-  {
    "number": "K253737",
    "kind": "510(k)",
    "date": "2026-02-03",
@@ -553,6 +553,16 @@
    "product_code": "QBJ",
    "code_label": "Integrated CGM (iCGM)",
    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253737"
+  },
+  {
+   "number": "K253701",
+   "kind": "510(k)",
+   "date": "2026-02-03",
+   "device": "SmartGuard Technology; Predictive Low Glucose Technology",
+   "applicant": "Medtronic Minimed",
+   "product_code": "QJI",
+   "code_label": "Interoperable automated glycemic controller (AID algorithm)",
+   "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253701"
   },
   {
    "number": "P160007/S058",
