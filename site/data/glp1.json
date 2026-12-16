@@ -1,6 +1,33 @@
 {
  "registry_scan": [
   {
+   "nct_id": "NCT06630585",
+   "title": "GIP/GLP-1RA as Adjunctive to Automated Insulin Delivery in Adults With Type 1 Diabetes",
+   "acronym": "AID-JUNCT",
+   "status": "ACTIVE_NOT_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 3"
+   ],
+   "phase_grade": "phase3",
+   "sponsor": "University of Bern",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes (T1D)"
+   ],
+   "enrollment": 42,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2025-02-14",
+   "primary_completion": "2026-12-23",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-01",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-12-15",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT06630585",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT06547918",
    "title": "SmartAdjust 2.0 System With Type 1 and Type 2 Diabetes",
    "acronym": null,
@@ -192,33 +219,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07929207",
-   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
-   "acronym": null,
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Diabetes Mellitus ( Type 1 and Type 2)",
-    "Respiratory Aspiration",
-    "Gastroparesis"
-   ],
-   "enrollment": 130,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2026-12-15",
-   "primary_completion": "2027-06-30",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2027-06-30",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-11-16",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07929207",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06588504",
    "title": "Research Study in Japan to Compare Dasiglucagon With Glucagon in Treating Very Low Levels of Blood Sugar in Asian Adults With Type 1 Diabetes and Testing of Dasiglucagon for the Same Condition in Japanese Adolescents",
    "acronym": null,
@@ -243,6 +243,33 @@
    "last_update": "2026-11-16",
    "has_results": true,
    "url": "https://clinicaltrials.gov/study/NCT06588504",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07929207",
+   "title": "Preoperative Gastric Ultrasound to Assess Stomach Contents and Aspiration Risk in Patients With Diabetes",
+   "acronym": null,
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [],
+   "phase_grade": null,
+   "sponsor": "Saglik Bilimleri Universitesi Gazi Yasargil Training and Research Hospital",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Diabetes Mellitus ( Type 1 and Type 2)",
+    "Respiratory Aspiration",
+    "Gastroparesis"
+   ],
+   "enrollment": 130,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2026-12-15",
+   "primary_completion": "2027-06-30",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2027-06-30",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-11-16",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07929207",
    "tracked": false
   },
   {
@@ -631,33 +658,6 @@
    "tracked": true
   },
   {
-   "nct_id": "NCT07087795",
-   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "Novo Nordisk A/S",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Diabetes Mellitus, Type 1"
-   ],
-   "enrollment": 96,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2025-07-01",
-   "primary_completion": "2026-09-12",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2026-09-25",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-08-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07087795",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06422494",
    "title": "The Role of the Adrenergic System in Hypoglycaemia Induced Inflammatory Response in People With Type 1 Diabetes and People Without Type 1 Diabetes-RAID-II",
    "acronym": "RAID-II",
@@ -683,6 +683,33 @@
    "last_update": "2026-08-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06422494",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07087795",
+   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "Novo Nordisk A/S",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "enrollment": 96,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2025-07-01",
+   "primary_completion": "2026-09-12",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2026-09-25",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-08-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07087795",
    "tracked": false
   },
   {
@@ -1018,6 +1045,33 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT07614412",
+   "title": "SHIELD-T1D: Shingrix and GLP-1 Agonist for Beta-Cell Preservation in Recent-Onset Type 1 Diabetes.",
+   "acronym": "SHIELD-T1D",
+   "status": "NOT_YET_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 2"
+   ],
+   "phase_grade": "phase2",
+   "sponsor": "Ministry of Health, Saudi Arabia",
+   "sponsor_class": "OTHER_GOV",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "enrollment": 240,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2027-01-01",
+   "primary_completion": "2028-01-31",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2028-12-31",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-05-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07614412",
+   "tracked": true
+  },
+  {
    "nct_id": "NCT03899402",
    "title": "Triple Therapy in T1DM",
    "acronym": null,
@@ -1043,33 +1097,6 @@
    "last_update": "2026-05-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT03899402",
-   "tracked": true
-  },
-  {
-   "nct_id": "NCT07614412",
-   "title": "SHIELD-T1D: Shingrix and GLP-1 Agonist for Beta-Cell Preservation in Recent-Onset Type 1 Diabetes.",
-   "acronym": "SHIELD-T1D",
-   "status": "NOT_YET_RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 2"
-   ],
-   "phase_grade": "phase2",
-   "sponsor": "Ministry of Health, Saudi Arabia",
-   "sponsor_class": "OTHER_GOV",
-   "conditions": [
-    "Type 1 Diabetes Mellitus"
-   ],
-   "enrollment": 240,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2027-01-01",
-   "primary_completion": "2028-01-31",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2028-12-31",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-05-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07614412",
    "tracked": true
   },
   {
@@ -1598,33 +1625,6 @@
    "last_update": "2026-01-28",
    "has_results": true,
    "url": "https://clinicaltrials.gov/study/NCT04614168",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT06630585",
-   "title": "GIP/GLP-1RA as Adjunctive to Automated Insulin Delivery in Adults With Type 1 Diabetes",
-   "acronym": "AID-JUNCT",
-   "status": "RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 3"
-   ],
-   "phase_grade": "phase3",
-   "sponsor": "University of Bern",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes (T1D)"
-   ],
-   "enrollment": 42,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2025-02-14",
-   "primary_completion": "2026-06",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2026-06",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-01-26",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06630585",
    "tracked": false
   },
   {
