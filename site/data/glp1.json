@@ -195,6 +195,31 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT07425912",
+   "title": "Real-World Evaluation of TouchCare Nano in Pediatric Type 1 Diabetes",
+   "acronym": "NANO-KIDS",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [],
+   "phase_grade": null,
+   "sponsor": "University of Campania Luigi Vanvitelli",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes Mellitus"
+   ],
+   "enrollment": 80,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2025-09-05",
+   "primary_completion": "2026-10-15",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-10-15",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-11-18",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07425912",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT07924553",
    "title": "Efficacy, Safety and Cardiovascular Protection of Mazdutide in Type 1 Diabetes",
    "acronym": null,
@@ -219,31 +244,6 @@
    "last_update": "2026-11-18",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT07924553",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT07425912",
-   "title": "Real-World Evaluation of TouchCare Nano in Pediatric Type 1 Diabetes",
-   "acronym": "NANO-KIDS",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [],
-   "phase_grade": null,
-   "sponsor": "University of Campania Luigi Vanvitelli",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes Mellitus"
-   ],
-   "enrollment": 80,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2025-09-05",
-   "primary_completion": "2026-10-15",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-10-15",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-11-18",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07425912",
    "tracked": false
   },
   {
@@ -713,33 +713,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT07087795",
-   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
-   "acronym": null,
-   "status": "ACTIVE_NOT_RECRUITING",
-   "why_stopped": null,
-   "phases": [
-    "Phase 1"
-   ],
-   "phase_grade": "phase1",
-   "sponsor": "Novo Nordisk A/S",
-   "sponsor_class": "INDUSTRY",
-   "conditions": [
-    "Diabetes Mellitus, Type 1"
-   ],
-   "enrollment": 96,
-   "enrollment_type": "ESTIMATED",
-   "start_date": "2025-07-01",
-   "primary_completion": "2026-09-12",
-   "primary_completion_type": "ESTIMATED",
-   "completion": "2026-09-25",
-   "completion_type": "ESTIMATED",
-   "last_update": "2026-08-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT07087795",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT06422494",
    "title": "The Role of the Adrenergic System in Hypoglycaemia Induced Inflammatory Response in People With Type 1 Diabetes and People Without Type 1 Diabetes-RAID-II",
    "acronym": "RAID-II",
@@ -765,6 +738,33 @@
    "last_update": "2026-08-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT06422494",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT07087795",
+   "title": "A Study to See the Effect of NNC0194-0499 Alone or in Combination With Semaglutide on Blood Sugar Control in People Living With Type 1 Diabetes",
+   "acronym": null,
+   "status": "ACTIVE_NOT_RECRUITING",
+   "why_stopped": null,
+   "phases": [
+    "Phase 1"
+   ],
+   "phase_grade": "phase1",
+   "sponsor": "Novo Nordisk A/S",
+   "sponsor_class": "INDUSTRY",
+   "conditions": [
+    "Diabetes Mellitus, Type 1"
+   ],
+   "enrollment": 96,
+   "enrollment_type": "ESTIMATED",
+   "start_date": "2025-07-01",
+   "primary_completion": "2026-09-12",
+   "primary_completion_type": "ESTIMATED",
+   "completion": "2026-09-25",
+   "completion_type": "ESTIMATED",
+   "last_update": "2026-08-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT07087795",
    "tracked": false
   },
   {
@@ -879,6 +879,33 @@
    "tracked": false
   },
   {
+   "nct_id": "NCT05536232",
+   "title": "Residual Insulin Secretion in Patients With Type 1 Diabetes Under a Low Carbohydrate Diet or a Ketogenic Diet",
+   "acronym": "KetoDiab",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Assistance Publique - Hôpitaux de Paris",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type1 Diabetes"
+   ],
+   "enrollment": 30,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2022-10-17",
+   "primary_completion": "2026-01-13",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-01-13",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-07-13",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT05536232",
+   "tracked": false
+  },
+  {
    "nct_id": "NCT05949281",
    "title": "Repurposing Colchicine for Reduction of Residual Inflammatory Risk in Type 1 Diabetes",
    "acronym": "REC1TE",
@@ -905,33 +932,6 @@
    "last_update": "2026-07-13",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT05949281",
-   "tracked": false
-  },
-  {
-   "nct_id": "NCT05536232",
-   "title": "Residual Insulin Secretion in Patients With Type 1 Diabetes Under a Low Carbohydrate Diet or a Ketogenic Diet",
-   "acronym": "KetoDiab",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Assistance Publique - Hôpitaux de Paris",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type1 Diabetes"
-   ],
-   "enrollment": 30,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2022-10-17",
-   "primary_completion": "2026-01-13",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-01-13",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-07-13",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT05536232",
    "tracked": false
   },
   {
@@ -1298,33 +1298,6 @@
    "tracked": false
   },
   {
-   "nct_id": "NCT06881472",
-   "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
-   "acronym": "GIPALANIN",
-   "status": "COMPLETED",
-   "why_stopped": null,
-   "phases": [
-    "N/A"
-   ],
-   "phase_grade": null,
-   "sponsor": "Asger Lund, MD",
-   "sponsor_class": "OTHER",
-   "conditions": [
-    "Type 1 Diabetes"
-   ],
-   "enrollment": 10,
-   "enrollment_type": "ACTUAL",
-   "start_date": "2025-01-01",
-   "primary_completion": "2026-01-16",
-   "primary_completion_type": "ACTUAL",
-   "completion": "2026-01-16",
-   "completion_type": "ACTUAL",
-   "last_update": "2026-04-29",
-   "has_results": false,
-   "url": "https://clinicaltrials.gov/study/NCT06881472",
-   "tracked": false
-  },
-  {
    "nct_id": "NCT05762107",
    "title": "A Study of the Effect of ZT-01 on Night-time Hypoglycemia in Type 1 Diabetes",
    "acronym": "ZONE",
@@ -1349,6 +1322,33 @@
    "last_update": "2026-04-29",
    "has_results": false,
    "url": "https://clinicaltrials.gov/study/NCT05762107",
+   "tracked": false
+  },
+  {
+   "nct_id": "NCT06881472",
+   "title": "The Separate and Combined Glucagonotropic Effects of Glucose-dependent Insulinotropic Polypeptide and Alanine in Subjects With and Without Type 1 Diabetes",
+   "acronym": "GIPALANIN",
+   "status": "COMPLETED",
+   "why_stopped": null,
+   "phases": [
+    "N/A"
+   ],
+   "phase_grade": null,
+   "sponsor": "Asger Lund, MD",
+   "sponsor_class": "OTHER",
+   "conditions": [
+    "Type 1 Diabetes"
+   ],
+   "enrollment": 10,
+   "enrollment_type": "ACTUAL",
+   "start_date": "2025-01-01",
+   "primary_completion": "2026-01-16",
+   "primary_completion_type": "ACTUAL",
+   "completion": "2026-01-16",
+   "completion_type": "ACTUAL",
+   "last_update": "2026-04-29",
+   "has_results": false,
+   "url": "https://clinicaltrials.gov/study/NCT06881472",
    "tracked": false
   },
   {
@@ -1771,6 +1771,18 @@
  "papers": {
   "adjunct": [
    {
+    "pmid": "43203087",
+    "title": "Dual GLP-1/GIP receptor agonist tirzepatide improves glycaemia and metabolic burden in a mouse model of double diabetes",
+    "journal": "J Endocrinol",
+    "pubdate": "2026 Dec 17",
+    "sortdate": "2026-12-17",
+    "authors": "Purcell AR, Foster-Powell A, Rodrigo N et al.",
+    "is_rct": false,
+    "is_review": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203087/",
+    "doi": "10.1530/JOE-26-0136"
+   },
+   {
     "pmid": "43181990",
     "title": "Semaglutide and Tirzepatide in Adults with Type 1 Diabetes: A Systematic Review and Single-Arm Meta-Analysis of Continuous Glucose Monitoring and Metabolic Outcomes",
     "journal": "Diabetes Technol Ther",
@@ -1853,18 +1865,6 @@
     "is_review": true,
     "url": "https://pubmed.ncbi.nlm.nih.gov/42946972/",
     "doi": "10.1111/dom.71428"
-   },
-   {
-    "pmid": "42991001",
-    "title": "Case Report: GADA-positive type 1 diabetes with diabetic ketoacidosis in a young adult with obesity temporally associated with unsupervised tirzepatide use for weight reduction",
-    "journal": "Front Endocrinol (Lausanne)",
-    "pubdate": "2026",
-    "sortdate": "2026-10-22",
-    "authors": "Lei M, Liu F, Sun L et al.",
-    "is_rct": false,
-    "is_review": false,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42991001/",
-    "doi": "10.3389/fendo.2026.1995854"
    }
   ],
   "beta_cell": [
@@ -1872,7 +1872,7 @@
     "pmid": "43112044",
     "title": "Optimizing non-insulin therapies in latent autoimmune diabetes in adults: an expert perspective on β-cell preservation",
     "journal": "Expert Opin Pharmacother",
-    "pubdate": "2026 Dec 1",
+    "pubdate": "2026 Dec",
     "sortdate": "2026-12-01",
     "authors": "Abrahimi N, Munir KM, Davis SN",
     "is_rct": false,
