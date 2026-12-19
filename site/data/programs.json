@@ -354,12 +354,6 @@
    "my_commentary": null,
    "news": [
     {
-     "title": "Diabetes Cell Therapy Merger Nears Close Ahead of Q1 2027 First Patient Dosing",
-     "outlet": "Streetwise Reports",
-     "date": "2026-10-20",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEFBNGc0SVkweURLckhGSk1YTWszcGNGZFFjQWlBX3dFNUthRFMwSkpWZE5scDFkb25leUJsTTMzUlNoUUliTjZXa05ZbDFkUEZIaTJ2eU5rM19zTWFaZzM3QjZLWVI3ZW1HeHJQQTdVZ2dGZ19RclJJbUw2VUVaYlRSMTNwbVJJUGJUdFJBUlQ0NTU1bTBIcXJDemFidWR2SFd2RVZlTU1sSzBEVlMwaV9DdTlyYlFGU3EyYjViNmRKcnJqcENSWVNwRFpDanNyREE?oc=5"
-    },
-    {
      "title": "People on the Move: Dr. Patricia Beaston Named Chief Medical Officer of Seraxis and Future BetaNova Biotherapeutics",
      "outlet": "BioBuzz",
      "date": "2026-10-22",
@@ -1191,6 +1185,12 @@
      "outlet": "Rheumatology Advisor",
      "date": "2026-11-10",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVBuWUxpVnlzT0VMdGJKLV83cFAyLVdNSzMzTHRPRlRBQWs2NHRvV2kzVTRKNEhtMzYwT2ZzWTI2SmVSLW4xdXJ6cDdkeUxIN2hkMEE4eC1rUU1rT1NHTVlwMGJrNDNaQlNGUXpCREFIMHNMQzhESWFsZlNNeW4zOEhhWnFRangwd0RnV1JNMndRQQ?oc=5"
+    },
+    {
+     "title": "Combined Immune Therapy Examined for Early Type 1 Diabetes",
+     "outlet": "Medscape",
+     "date": "2026-11-09",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGFhN3kxV2d4XzRRRUJrdUNDQTRJSTJVREVwQmhiaUdhVG9IQmN4SnNFeV9yaUZYenlaODA3SG0zc3ROX3JSOHhveG10Y2ZKQzRmYWJPaWtaeFUxUXdGNVRReWJ5X1JDZTRIb0xVclpSQTJ1M1hEdEdnWkwxT2xwTmpMTW9KaDJaaXlGYVpyeE15UF9ZNjhiTDREVnpSTEdEa3gyb1NodHRRZjllUlE?oc=5"
     }
    ]
   },
@@ -1428,6 +1428,12 @@
    "flags": [],
    "my_commentary": null,
    "news": [
+    {
+     "title": "New Publication: A Roadmap for Disease-Modifying Therapies for T1D",
+     "outlet": "Breakthrough T1D",
+     "date": "2026-10-22",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY093MTFJRXRuUk1BMnY1V19HTmh3bE1Gc090R09hZklTSkZaZWd6TVFOVmVveW1ONVU1cGdmdVBNMEtXeXFNckZwY1dHY2VJRjgzSmplUzR1NzdySDBUbFBrR0pnejhMTlFYZEV3LW96aFNsNXpQYm1oc2xiNi1kek1ncmlKRDA4TTJIQVZnWlprM08zNUdVakVvSzF4Zw?oc=5"
+    },
     {
      "title": "WHO’s First Adult Type 1 Diabetes Guidelines: What Counts as Essential Care?",
      "outlet": "Diabetes In Control",
@@ -2463,12 +2469,6 @@
   ],
   "seraxis-sr02": [
    {
-    "title": "Diabetes Cell Therapy Merger Nears Close Ahead of Q1 2027 First Patient Dosing",
-    "outlet": "Streetwise Reports",
-    "date": "2026-10-20",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWEFBNGc0SVkweURLckhGSk1YTWszcGNGZFFjQWlBX3dFNUthRFMwSkpWZE5scDFkb25leUJsTTMzUlNoUUliTjZXa05ZbDFkUEZIaTJ2eU5rM19zTWFaZzM3QjZLWVI3ZW1HeHJQQTdVZ2dGZ19RclJJbUw2VUVaYlRSMTNwbVJJUGJUdFJBUlQ0NTU1bTBIcXJDemFidWR2SFd2RVZlTU1sSzBEVlMwaV9DdTlyYlFGU3EyYjViNmRKcnJqcENSWVNwRFpDanNyREE?oc=5"
-   },
-   {
     "title": "People on the Move: Dr. Patricia Beaston Named Chief Medical Officer of Seraxis and Future BetaNova Biotherapeutics",
     "outlet": "BioBuzz",
     "date": "2026-10-22",
@@ -2545,10 +2545,22 @@
     "outlet": "Rheumatology Advisor",
     "date": "2026-11-10",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVBuWUxpVnlzT0VMdGJKLV83cFAyLVdNSzMzTHRPRlRBQWs2NHRvV2kzVTRKNEhtMzYwT2ZzWTI2SmVSLW4xdXJ6cDdkeUxIN2hkMEE4eC1rUU1rT1NHTVlwMGJrNDNaQlNGUXpCREFIMHNMQzhESWFsZlNNeW4zOEhhWnFRangwd0RnV1JNMndRQQ?oc=5"
+   },
+   {
+    "title": "Combined Immune Therapy Examined for Early Type 1 Diabetes",
+    "outlet": "Medscape",
+    "date": "2026-11-09",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGFhN3kxV2d4XzRRRUJrdUNDQTRJSTJVREVwQmhiaUdhVG9IQmN4SnNFeV9yaUZYenlaODA3SG0zc3ROX3JSOHhveG10Y2ZKQzRmYWJPaWtaeFUxUXdGNVRReWJ5X1JDZTRIb0xVclpSQTJ1M1hEdEdnWkwxT2xwTmpMTW9KaDJaaXlGYVpyeE15UF9ZNjhiTDREVnpSTEdEa3gyb1NodHRRZjllUlE?oc=5"
    }
   ],
   "sanofi-frexalimab": [],
   "verapamil-clver": [
+   {
+    "title": "New Publication: A Roadmap for Disease-Modifying Therapies for T1D",
+    "outlet": "Breakthrough T1D",
+    "date": "2026-10-22",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY093MTFJRXRuUk1BMnY1V19HTmh3bE1Gc090R09hZklTSkZaZWd6TVFOVmVveW1ONVU1cGdmdVBNMEtXeXFNckZwY1dHY2VJRjgzSmplUzR1NzdySDBUbFBrR0pnejhMTlFYZEV3LW96aFNsNXpQYm1oc2xiNi1kek1ncmlKRDA4TTJIQVZnWlprM08zNUdVakVvSzF4Zw?oc=5"
+   },
    {
     "title": "WHO’s First Adult Type 1 Diabetes Guidelines: What Counts as Essential Care?",
     "outlet": "Diabetes In Control",
