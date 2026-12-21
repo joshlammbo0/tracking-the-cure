@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T16:13:37Z",
+ "built_at": "2026-12-21T20:19:38Z",
  "offline_build": false,
  "counts": {
   "programs": 22,
@@ -13,529 +13,529 @@
   "ClinicalTrials.gov": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:12:55.170972Z"
+   "at": "2026-12-21T20:18:08.174089Z"
   },
   "Source link check": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:12:55.172294Z"
+   "at": "2026-12-21T20:18:43.293231Z"
   },
   "PubMed (cure literature)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:12:59.278260Z"
+   "at": "2026-12-21T20:18:47.559406Z"
   },
   "Google News RSS (headlines)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:20.423259Z"
+   "at": "2026-12-21T20:19:09.134313Z"
   },
   "ClinicalTrials.gov (GLP-1 scan)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:20.557881Z"
+   "at": "2026-12-21T20:19:09.493106Z"
   },
   "PubMed (GLP-1 in T1D)": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:23.216206Z"
+   "at": "2026-12-21T20:19:15.760430Z"
   },
   "openFDA drug labels": {
    "ok": false,
    "detail": "HTTPError: 404 Client Error: Not Found for url: https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22Rybelsus%22&limit=1&sort=effective_time%3Adesc",
-   "at": "2026-12-20T16:13:26.898854Z"
+   "at": "2026-12-21T20:19:19.105784Z"
   },
   "openFDA device decisions": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:27.821209Z"
+   "at": "2026-12-21T20:19:19.976604Z"
   },
   "Market data: DXCM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:28.531902Z"
+   "at": "2026-12-21T20:19:21.563528Z"
   },
   "SEC EDGAR: DXCM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:28.818626Z"
+   "at": "2026-12-21T20:19:21.956667Z"
   },
   "Market data: PODD": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:29.298053Z"
+   "at": "2026-12-21T20:19:22.735579Z"
   },
   "SEC EDGAR: PODD": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:29.356087Z"
+   "at": "2026-12-21T20:19:22.798172Z"
   },
   "Market data: TNDM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:29.943071Z"
+   "at": "2026-12-21T20:19:23.680263Z"
   },
   "SEC EDGAR: TNDM": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:29.959369Z"
+   "at": "2026-12-21T20:19:23.728443Z"
   },
   "Market data: BBNX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:30.418204Z"
+   "at": "2026-12-21T20:19:24.500517Z"
   },
   "SEC EDGAR: BBNX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:30.568982Z"
+   "at": "2026-12-21T20:19:24.546286Z"
   },
   "Market data: MMED": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:31.073686Z"
+   "at": "2026-12-21T20:19:25.344536Z"
   },
   "SEC EDGAR: MMED": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:31.109466Z"
+   "at": "2026-12-21T20:19:25.536114Z"
   },
   "Market data: SENS": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:31.581306Z"
+   "at": "2026-12-21T20:19:26.539222Z"
   },
   "SEC EDGAR: SENS": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:31.681258Z"
+   "at": "2026-12-21T20:19:26.676780Z"
   },
   "Market data: EMBC": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:32.181755Z"
+   "at": "2026-12-21T20:19:27.571688Z"
   },
   "SEC EDGAR: EMBC": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:32.274285Z"
+   "at": "2026-12-21T20:19:27.687984Z"
   },
   "Market data: ABT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:32.805265Z"
+   "at": "2026-12-21T20:19:28.651388Z"
   },
   "SEC EDGAR: ABT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:32.831760Z"
+   "at": "2026-12-21T20:19:28.692304Z"
   },
   "Market data: MDT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:33.375994Z"
+   "at": "2026-12-21T20:19:29.726744Z"
   },
   "SEC EDGAR: MDT": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:33.403753Z"
+   "at": "2026-12-21T20:19:29.778996Z"
   },
   "Market data: LLY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:33.994170Z"
+   "at": "2026-12-21T20:19:30.760376Z"
   },
   "SEC EDGAR: LLY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:34.008060Z"
+   "at": "2026-12-21T20:19:30.802130Z"
   },
   "Market data: NVO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:34.724670Z"
+   "at": "2026-12-21T20:19:31.906082Z"
   },
   "SEC EDGAR: NVO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:34.737402Z"
+   "at": "2026-12-21T20:19:31.965677Z"
   },
   "Market data: SNY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:35.337324Z"
+   "at": "2026-12-21T20:19:33.010326Z"
   },
   "SEC EDGAR: SNY": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:35.356691Z"
+   "at": "2026-12-21T20:19:33.058372Z"
   },
   "Market data: VRTX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:35.834690Z"
+   "at": "2026-12-21T20:19:33.926004Z"
   },
   "SEC EDGAR: VRTX": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:35.849080Z"
+   "at": "2026-12-21T20:19:33.982479Z"
   },
   "Market data: SANA": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:36.288347Z"
+   "at": "2026-12-21T20:19:34.814945Z"
   },
   "SEC EDGAR: SANA": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:36.356530Z"
+   "at": "2026-12-21T20:19:34.855282Z"
   },
   "Market data: CRSP": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:36.764194Z"
+   "at": "2026-12-21T20:19:35.686549Z"
   },
   "SEC EDGAR: CRSP": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:36.786199Z"
+   "at": "2026-12-21T20:19:36.113873Z"
   },
   "Market data: DMYD-B.ST": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:37.354562Z"
+   "at": "2026-12-21T20:19:37.082548Z"
   },
   "Market data: SVA.TO": {
    "ok": true,
    "detail": "refreshed",
-   "at": "2026-12-20T16:13:37.967619Z"
+   "at": "2026-12-21T20:19:38.082648Z"
   }
  },
  "links": {
   "https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://abbott.mediaroom.com/2026-08-25-Abbott-receives-FDA-authorization-for-worlds-first-dual-glucose-ketone-sensing-technology-for-people-with-diabetes": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://attd.kenes.com/": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT03513939": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT04786262": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT05018585": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT05565248": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT05791201": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT06111586": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT06338553": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT06575426": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT06914895": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT07222137": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT07222332": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT07430332": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT07503028": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://clinicaltrials.gov/study/NCT07581197": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1001/jama.2023.2064": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/EVIDoa2500173": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMc2302677": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMc2604408": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMoa1902226": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMoa2006136": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMoa2306691": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMoa2308743": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.1056/NEJMoa2506549": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.2337/dc16-0690": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.2337/dc16-0691": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.2337/dc25-2249": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://doi.org/10.2337/dc25-2379": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://investor.tandemdiabetes.com/news-releases/news-release-details/tandem-diabetes-cares-control-iq-automated-insulin-delivery/": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://investors.dexcom.com/": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://investors.dexcom.com/news/news-details/2026/Dexcom-Reaffirms-CGM-Benefits-for-All-People-With-Diabetes-and-Continues-Momentum-Toward-Earlier-Stage-Intervention-and-Preventative-Care-at-ADA-2026/default.aspx": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://investors.vrtx.com/news-releases/news-release-details/vertex-reports-first-quarter-2026-financial-results": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://investors.vrtx.com/node/33221/pdf": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://ir.sana.com/news-releases/news-release-details/sana-biotechnology-reports-second-quarter-2026-financial-results": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://news.cision.com/diamyd-medical-ab/r/diamyd-medical-discontinues-diagnode-3-following-evaluation-confirming-futility--initiates-strategic,c4333531": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://news.vrtx.com/news-releases/news-release-details/vertex-reports-second-quarter-2026-financial-results": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://professional.diabetes.org/scientific-sessions": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://trials.lilly.com/en-US/trial/589916": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160017": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P160048": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250012": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250049": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203768": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K220916": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K234070": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K243214": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250930": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252818": {
    "state": "unreachable",
    "code": 400,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260001": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260429": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261461": {
-   "state": "unreachable",
-   "code": 400,
-   "checked": "2026-12-14"
+   "state": "ok",
+   "code": 200,
+   "checked": "2026-12-21"
   },
   "https://www.barchart.com/story/news/31674354/sernova-biotherapeutics-provides-update-on-phase-1-2-clinical-trial-of-cell-pouch-bio-hybrid-organ-for-treatment-of-type-1-diabetes": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.easd.org/annual-meeting/": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.easd.org/annual-meeting/easd-2026/": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fda.gov/media/164864/download": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fiercebiotech.com/biotech/novo-nordisk-offloads-diabetes-assets-aspect-amid-cell-therapy-retreat": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fiercebiotech.com/medtech/dexcom-wins-fda-clearance-15-day-g7-cgm-sensor": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.globenewswire.com/news-release/2026/03/13/3255502/0/en/sana-biotechnology-announces-continued-positive-clinical-results-through-14-months-from-type-1-diabetes-study-of-islet-cell-transplantation-without-immunosuppression.html": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.globenewswire.com/news-release/2026/04/13/3272888/0/en/sana-biotechnology-and-mayo-clinic-announce-strategic-collaboration-focused-on-improving-care-in-type-1-diabetes-and-accelerating-development-of-sc451.html": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.medtechdive.com/news/beta-bionics-insulin-patch-pump-gets-fda-nod/830332/": {
    "state": "unreachable",
    "code": 403,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.sec.gov/Archives/edgar/data/1121404/000119312526014575/d100861dex991.htm": {
    "state": "ok",
    "code": 200,
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-can-delay-onset-type-1-diabetes": {
    "state": "broken",
