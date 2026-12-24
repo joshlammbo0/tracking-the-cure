@@ -201,16 +201,16 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFlOY1o5NE5Cd2JvZ2VZdTBSOTRVUU9YenVPQ3BLMlF0U0dOUlVtVl94bHRQRW5rWDlGdXQwZEZKaHpqLXBOTEdyVi0zeGV6LWNKaVBQczJRdUxiZ1NSWi1ZUnlYbm5WQWVlVGhZWHlmb3NVckt6QjlsblpaTE5PNHZITVhTMHZKYml6UE55SGctSmpfSHpKVG5aem50bXpoSTNRSg?oc=5"
     },
     {
-     "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-     "outlet": "CRISPR Medicine News",
-     "date": "2026-11-03",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-    },
-    {
      "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
      "outlet": "Denkstrom",
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUsyRG90dWE5LThabXpHRmktaWtCeUMxUWxWVmdYdnFiMnVWSUxyVXNVV2pGbXVlUnBnNlFLU09oYm84ZXRqd1RuTkN0SE5hV3Y5Z2JESFlwY2tLU0tnbVVUcm42d2VkcHlGYk4taUFsU2xXa1JQMV9GMWtnSFRnQlNnMmJBbnhzYjNF?oc=5"
+    },
+    {
+     "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
+     "outlet": "CRISPR Medicine News",
+     "date": "2026-11-03",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
     }
    ]
   },
@@ -430,14 +430,7 @@
     }
    ],
    "my_commentary": null,
-   "news": [
-    {
-     "title": "Why Is the Stem Cell Therapy for Diabetes and Related Conditions",
-     "outlet": "openPR.com",
-     "date": "2026-12-22",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
-    }
-   ]
+   "news": []
   },
   {
    "id": "sana-up421",
@@ -499,6 +492,12 @@
    "my_commentary": null,
    "news": [
     {
+     "title": "Sana Biotechnology, Inc. Submits SC451 IND and Updates Timelines for SG293 and SG227",
+     "outlet": "Nasdaq",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2JQSEMxaEtzS3BUMUthZi1ad21MZG9HdTdBMGRmNnFyazZHUmgzR09sWU5tcmlXczZyMjRlX2Jka3c1QkdETXo0U0E1SGJkVDl1N2lJQU5DWU5zd21KR3N1SzlNbFlmX3d3VUliVThRaDU5RHRTVFdhWFp6bnpOcDhZNDlYYnpaMlpJQ0ZLbnd3eFdLNVhES3JIMDZ4N3dvenFlX3J1STBHQWFQRkhV?oc=5"
+    },
+    {
      "title": "Sana gets FDA clearance to test stem cell-derived islets without immunosuppression",
      "outlet": "AllSci",
      "date": "2026-12-21",
@@ -509,12 +508,6 @@
      "outlet": "Dealroom",
      "date": "2026-12-21",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWp6ajZLQVN0dkFmeWZQVkM4OW02Z2N1RkpLRGdMcFBFUEJLcUtFTnE5dXBDMXhZWm5jMW5qRWtQWnR6NkZDUTdFOHYzSVhnZk96MDdLcU9WYkhlNGZZQmxlTzRTSzZ4VnZEeFlEcWl0YzdiOWJiVVRxUFdNenJOXzBVbEFydm9aYy1OMG82ZkhSQXJGSGlINnZ4M0xZaTg?oc=5"
-    },
-    {
-     "title": "Sana Biotechnology Receives FDA Clearance for SC451 Clinical Trial",
-     "outlet": "The Globe and Mail",
-     "date": "2026-12-22",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVTE4UU5ibWVFd1poTDVhLTlNajNxRW5NUzZ3Uk1SOThJUDZuZTRtMHA5RjZ6T2g1WVAtQ1JzcHNsc0dMM2dPREZGYzIteXhfNGJ4NllNN255dkV5T0ZOeV95N2QxTjRkMjhvTm90Rnd4Uzl4NXNqRjdQdXBGbGU3Z1NrWTBUaElObDZDeEkzckxXd2s1NEQ3c1I1anFjemlCZGtHTHdNVGJMeE1Ya3FtVThtXzlFR3pGeTNnVDZrREh5QTNhOUF1WW5NdHByRHNxSC0xZER4VVN2NWtMZUFxYg?oc=5"
     }
    ]
   },
@@ -560,16 +553,16 @@
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRExQYl82Z3Z4aS1NMlpDb3M3ZGtxQmJhb0U0UWFxcUpWUHFfLS1hbkRKVWRtMWdWZTdkUXlLa0piYVlJM014bk9KQWFUZ3RvbHR6WHZ3dEp2NWYxMHU0RGlwaS1oNHAwVldWWjZTR3VFd3J5eVcwQm9GaHBQOG51TjFOVTJ4SHVHRVFGV1RB?oc=5"
     },
     {
-     "title": "FDA Approves Sana’s SC451 IND Application for Type 1 Diabetes Trial",
-     "outlet": "The Clinical Trial Vanguard",
-     "date": "2026-12-22",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0R3ZTV2NGg0NzdHNWZiNHRLQWhkaFpTWWE4S3QxSVctRVJ5ZFAtOWtKbFJod2x0TjB0UnFNazQ4VFRsV3pERFBBbjF1eUJZNE02ZFBzd1BaR2dNUDRuazM2VnlhTHkzcUc5cVN1MFRqcjR4QXRaeENzRFNRcDdwOE5RY2MwOVI0YmZ2RU9CVEZXRFRXaXZYaWEyeFR5ZTJNNWJvMHh6dDJWX2U1M21N?oc=5"
-    },
-    {
      "title": "FDA Clears IND for Sana's SC451 Islet Cell Therapy in Type 1 Diabetes",
      "outlet": "BioPharm International",
      "date": "2026-12-22",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDEyclVjLWtsTlJLM2Z1Y3BQQ205TVY2Z1BpSEJoWUEtSi03dGtqR1prQWljSTlGU1p5VFBRYVMxMHVVUklNaEVjdTd6Y0MtengxTTVQMmFSdVhDMG1UZmdIS1doMFh3SEJzM01SaFNVUzgxTUpFeWNoaElwaGw4NlI3cHJUdmxaaEZRVG9pQTA1T2tJZjNNSlJtaExnM1RoZFQxYTE2ak5Yc1dFTEtlREtB?oc=5"
+    },
+    {
+     "title": "Sana Biotechnology, Inc. Announces FDA Clearance of IND Application for SC451 in Type 1 Diabetes",
+     "outlet": "Nasdaq",
+     "date": "2026-12-21",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTNNSDFYNVJMbGxWMXhMZ0t1RzlhSmJIWXpGOVpLcGpzVEplTjNIcVNoemVHQU45bnlhdS1GY1hjYjZfSzlWQjd1ZVVKZ2hOQk02bVFyN1R5QTZkVjN0enZOeXZaZ2J5YTAzMDJ0aE9BYmVOcmFWdkVRWnRCY3gzSTNZOC13SnlQUk42eDlQdDRuTDUweVpndFRJbGo4Q2h0TGh1U1Y4bC1pTWE4RjN1N1hMbFBzUDg?oc=5"
     }
    ]
   },
@@ -1689,6 +1682,12 @@
    "my_commentary": null,
    "news": [
     {
+     "title": "What the gut says about tirzepatide and semaglutide",
+     "outlet": "Medical Xpress",
+     "date": "2026-12-01",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5"
+    },
+    {
      "title": "Retatrutide First to Top Tirzepatide for Weight Loss in Phase 3 Trial",
      "outlet": "Patient Care Online",
      "date": "2026-12-07",
@@ -1699,12 +1698,6 @@
      "outlet": "The American Journal of Managed Care",
      "date": "2026-12-07",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5"
-    },
-    {
-     "title": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5",
-     "outlet": "HCP Live",
-     "date": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6RmZmTXVCcEhsSWJRT3N6Umlka1lWdm5VclZzNDRyT0h3MjVuams3c19iTFJHN2M4UjNWWTJWTVlETjFoeUJiSE5TY3B6TXNLTGF4WVpCMFA1b1lhdXpTY1V0RFBXOVQ2MWFkc2lpejBUUzNJT3Y3b005ZTRrc3FvLWc0QkNsTS1MUjZiZw?oc=5"
     }
    ]
   },
@@ -1862,7 +1855,7 @@
     {
      "title": "WHO prequalifies Novo Nordisk's injectable semaglutide for type 2 diabetes",
      "outlet": "Reuters",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEx5Nzk0Vm9Od2lmRlBHbEsxRXZQcXJhTGQ3VTZHV25GUGpVOWxnemNYV2tmY0lYNmlXblVrVmNjMDkzTm1GZWg5dUE4QzJwTkVpRE5RRFVZT0ZOZzJkeFRxNThMaF9LZlFNYXhDR0FqWEs3dmo1TV9paS1qN1BFMnZnc2dXWG5CV0dyMWxhcENWUzdsOGdnYzdiSGJZdmpmMmZBc3FEY09rUldnNUlyVXB1VTBaTmRTN3RDMDltTQ?oc=5"
     }
    ]
@@ -2184,16 +2177,16 @@
     "doi": "10.1080/19382014.2026.2658317"
    },
    {
-    "pmid": "43224825",
-    "title": "Extended Perfused Culture of cm-Scale Endocrine Pancreatic Tissues Created Through Sacrificial Embedded Printing Into Alginate",
-    "journal": "Adv Healthc Mater",
-    "pubdate": "2026 Dec 21",
-    "sortdate": "2026-12-21",
-    "authors": "Moeun BN, Ebrahimi Orimi H, Lescot T et al.",
+    "pmid": "43231386",
+    "title": "On bats and humans: uncovering ISG15 as a pancreatic islet resistance factor in type 1 diabetes",
+    "journal": "Diabetologia",
+    "pubdate": "2026 Dec 22",
+    "sortdate": "2026-12-22",
+    "authors": "Martin-Vazquez E, Yi X, Bonfim MF et al.",
     "is_rct": false,
     "is_review": false,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43224825/",
-    "doi": "10.1002/adhm.72037"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231386/",
+    "doi": "10.1007/s00125-026-06956-3"
    }
   ],
   "gene_edited": [
@@ -2442,16 +2435,16 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFlOY1o5NE5Cd2JvZ2VZdTBSOTRVUU9YenVPQ3BLMlF0U0dOUlVtVl94bHRQRW5rWDlGdXQwZEZKaHpqLXBOTEdyVi0zeGV6LWNKaVBQczJRdUxiZ1NSWi1ZUnlYbm5WQWVlVGhZWHlmb3NVckt6QjlsblpaTE5PNHZITVhTMHZKYml6UE55SGctSmpfSHpKVG5aem50bXpoSTNRSg?oc=5"
    },
    {
-    "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-    "outlet": "CRISPR Medicine News",
-    "date": "2026-11-03",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-   },
-   {
     "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
     "outlet": "Denkstrom",
     "date": "2026-11-18",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUsyRG90dWE5LThabXpHRmktaWtCeUMxUWxWVmdYdnFiMnVWSUxyVXNVV2pGbXVlUnBnNlFLU09oYm84ZXRqd1RuTkN0SE5hV3Y5Z2JESFlwY2tLU0tnbVVUcm42d2VkcHlGYk4taUFsU2xXa1JQMV9GMWtnSFRnQlNnMmJBbnhzYjNF?oc=5"
+   },
+   {
+    "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
+    "outlet": "CRISPR Medicine News",
+    "date": "2026-11-03",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
    }
   ],
   "celltrans-lantidra": [
@@ -2482,15 +2475,14 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPazBnUk9mdWVadmpjdlJMdFZLbWhFX3FkOUZvSmZucTJjeFBtZE5iR2VGVkdkV2VoU1dRUzMzQkFaaE5lcEpHMkNRZnd4dXFEY3E0RC1EcDNIazczbnI5M0VLbU9KM1k1R0xVSDdJRENhSkZobzl3Q0VwN0MtNWZ3SGhPUWlrUlVmVno2SGFralZlYjJ5Nnh5WTZLOHFyOVZyVFNsSk43Z0lETGhlT2VMQk1yMENMbTdFSmdUUDlEUW52MERfQTQ0?oc=5"
    }
   ],
-  "celregen-crg002": [
-   {
-    "title": "Why Is the Stem Cell Therapy for Diabetes and Related Conditions",
-    "outlet": "openPR.com",
-    "date": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
-   }
-  ],
+  "celregen-crg002": [],
   "sana-up421": [
+   {
+    "title": "Sana Biotechnology, Inc. Submits SC451 IND and Updates Timelines for SG293 and SG227",
+    "outlet": "Nasdaq",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2JQSEMxaEtzS3BUMUthZi1ad21MZG9HdTdBMGRmNnFyazZHUmgzR09sWU5tcmlXczZyMjRlX2Jka3c1QkdETXo0U0E1SGJkVDl1N2lJQU5DWU5zd21KR3N1SzlNbFlmX3d3VUliVThRaDU5RHRTVFdhWFp6bnpOcDhZNDlYYnpaMlpJQ0ZLbnd3eFdLNVhES3JIMDZ4N3dvenFlX3J1STBHQWFQRkhV?oc=5"
+   },
    {
     "title": "Sana gets FDA clearance to test stem cell-derived islets without immunosuppression",
     "outlet": "AllSci",
@@ -2502,12 +2494,6 @@
     "outlet": "Dealroom",
     "date": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWp6ajZLQVN0dkFmeWZQVkM4OW02Z2N1RkpLRGdMcFBFUEJLcUtFTnE5dXBDMXhZWm5jMW5qRWtQWnR6NkZDUTdFOHYzSVhnZk96MDdLcU9WYkhlNGZZQmxlTzRTSzZ4VnZEeFlEcWl0YzdiOWJiVVRxUFdNenJOXzBVbEFydm9aYy1OMG82ZkhSQXJGSGlINnZ4M0xZaTg?oc=5"
-   },
-   {
-    "title": "Sana Biotechnology Receives FDA Clearance for SC451 Clinical Trial",
-    "outlet": "The Globe and Mail",
-    "date": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVTE4UU5ibWVFd1poTDVhLTlNajNxRW5NUzZ3Uk1SOThJUDZuZTRtMHA5RjZ6T2g1WVAtQ1JzcHNsc0dMM2dPREZGYzIteXhfNGJ4NllNN255dkV5T0ZOeV95N2QxTjRkMjhvTm90Rnd4Uzl4NXNqRjdQdXBGbGU3Z1NrWTBUaElObDZDeEkzckxXd2s1NEQ3c1I1anFjemlCZGtHTHdNVGJMeE1Ya3FtVThtXzlFR3pGeTNnVDZrREh5QTNhOUF1WW5NdHByRHNxSC0xZER4VVN2NWtMZUFxYg?oc=5"
    }
   ],
   "sana-sc451": [
@@ -2518,16 +2504,16 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRExQYl82Z3Z4aS1NMlpDb3M3ZGtxQmJhb0U0UWFxcUpWUHFfLS1hbkRKVWRtMWdWZTdkUXlLa0piYVlJM014bk9KQWFUZ3RvbHR6WHZ3dEp2NWYxMHU0RGlwaS1oNHAwVldWWjZTR3VFd3J5eVcwQm9GaHBQOG51TjFOVTJ4SHVHRVFGV1RB?oc=5"
    },
    {
-    "title": "FDA Approves Sana’s SC451 IND Application for Type 1 Diabetes Trial",
-    "outlet": "The Clinical Trial Vanguard",
-    "date": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0R3ZTV2NGg0NzdHNWZiNHRLQWhkaFpTWWE4S3QxSVctRVJ5ZFAtOWtKbFJod2x0TjB0UnFNazQ4VFRsV3pERFBBbjF1eUJZNE02ZFBzd1BaR2dNUDRuazM2VnlhTHkzcUc5cVN1MFRqcjR4QXRaeENzRFNRcDdwOE5RY2MwOVI0YmZ2RU9CVEZXRFRXaXZYaWEyeFR5ZTJNNWJvMHh6dDJWX2U1M21N?oc=5"
-   },
-   {
     "title": "FDA Clears IND for Sana's SC451 Islet Cell Therapy in Type 1 Diabetes",
     "outlet": "BioPharm International",
     "date": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDEyclVjLWtsTlJLM2Z1Y3BQQ205TVY2Z1BpSEJoWUEtSi03dGtqR1prQWljSTlGU1p5VFBRYVMxMHVVUklNaEVjdTd6Y0MtengxTTVQMmFSdVhDMG1UZmdIS1doMFh3SEJzM01SaFNVUzgxTUpFeWNoaElwaGw4NlI3cHJUdmxaaEZRVG9pQTA1T2tJZjNNSlJtaExnM1RoZFQxYTE2ak5Yc1dFTEtlREtB?oc=5"
+   },
+   {
+    "title": "Sana Biotechnology, Inc. Announces FDA Clearance of IND Application for SC451 in Type 1 Diabetes",
+    "outlet": "Nasdaq",
+    "date": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTNNSDFYNVJMbGxWMXhMZ0t1RzlhSmJIWXpGOVpLcGpzVEplTjNIcVNoemVHQU45bnlhdS1GY1hjYjZfSzlWQjd1ZVVKZ2hOQk02bVFyN1R5QTZkVjN0enZOeXZaZ2J5YTAzMDJ0aE9BYmVOcmFWdkVRWnRCY3gzSTNZOC13SnlQUk42eDlQdDRuTDUweVpndFRJbGo4Q2h0TGh1U1Y4bC1pTWE4RjN1N1hMbFBzUDg?oc=5"
    }
   ],
   "sernova-cellpouch": [],
@@ -2586,6 +2572,12 @@
   ],
   "lilly-tirzepatide-t1d": [
    {
+    "title": "What the gut says about tirzepatide and semaglutide",
+    "outlet": "Medical Xpress",
+    "date": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5"
+   },
+   {
     "title": "Retatrutide First to Top Tirzepatide for Weight Loss in Phase 3 Trial",
     "outlet": "Patient Care Online",
     "date": "2026-12-07",
@@ -2596,12 +2588,6 @@
     "outlet": "The American Journal of Managed Care",
     "date": "2026-12-07",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVVNcW9sbmZfTmM3WWJPVDVDRnliZThxZHNxazhwa1MyMGhKeFB4ZXpFel81Q2F1LXh6M0dWUURzcEZ1N2JmREF3ekh4TEFFVDE5WWlsUUIwRUp5YVRYOXBxZnFuaUhnWG5Cbzh6Ri1QM3Znd0p5a3gxSUpyNzJSWTR1Q3BpYlk5TkRvTmx2ZElsX18zZ29r?oc=5"
-   },
-   {
-    "title": "Retatrutide Tops Tirzepatide for Weight Loss in TRIUMPH-5",
-    "outlet": "HCP Live",
-    "date": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6RmZmTXVCcEhsSWJRT3N6Umlka1lWdm5VclZzNDRyT0h3MjVuams3c19iTFJHN2M4UjNWWTJWTVlETjFoeUJiSE5TY3B6TXNLTGF4WVpCMFA1b1lhdXpTY1V0RFBXOVQ2MWFkc2lpejBUUzNJT3Y3b005ZTRrc3FvLWc0QkNsTS1MUjZiZw?oc=5"
    }
   ],
   "semaglutide-adjust-t1d": [
@@ -2620,7 +2606,7 @@
    {
     "title": "WHO prequalifies Novo Nordisk's injectable semaglutide for type 2 diabetes",
     "outlet": "Reuters",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEx5Nzk0Vm9Od2lmRlBHbEsxRXZQcXJhTGQ3VTZHV25GUGpVOWxnemNYV2tmY0lYNmlXblVrVmNjMDkzTm1GZWg5dUE4QzJwTkVpRE5RRFVZT0ZOZzJkeFRxNThMaF9LZlFNYXhDR0FqWEs3dmo1TV9paS1qN1BFMnZnc2dXWG5CV0dyMWxhcENWUzdsOGdnYzdiSGJZdmpmMmZBc3FEY09rUldnNUlyVXB1VTBaTmRTN3RDMDltTQ?oc=5"
    }
   ],
