@@ -1786,6 +1786,18 @@
   ],
   "beta_cell": [
    {
+    "pmid": "43254169",
+    "title": "GLP-1 receptor agonists versus SGLT2 inhibitors in bipolar disorder and type 2 diabetes: Suicidality and healthcare utilization",
+    "journal": "J Affect Disord",
+    "pubdate": "2026 Dec 29",
+    "sortdate": "2026-12-29",
+    "authors": "Singh B, Ali HM, Kruse JL et al.",
+    "is_rct": false,
+    "is_review": false,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254169/",
+    "doi": "10.1016/j.jad.2026.122930"
+   },
+   {
     "pmid": "43112044",
     "title": "Optimizing non-insulin therapies in latent autoimmune diabetes in adults: an expert perspective on β-cell preservation",
     "journal": "Expert Opin Pharmacother",
@@ -1868,18 +1880,6 @@
     "is_review": false,
     "url": "https://pubmed.ncbi.nlm.nih.gov/42272327/",
     "doi": "10.1002/dmrr.70191"
-   },
-   {
-    "pmid": "42250233",
-    "title": "Use of second-generation incretin analogs (GLP-1 and GIP receptor agonists) in type 1 diabetes and latent autoimmune diabetes in adults: A systematic review",
-    "journal": "J Am Assoc Nurse Pract",
-    "pubdate": "2026 Jun 9",
-    "sortdate": "2026-06-09",
-    "authors": "Horne MP, Pollard H, Day H et al.",
-    "is_rct": false,
-    "is_review": false,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42250233/",
-    "doi": "10.1097/JXX.0000000000001303"
    }
   ],
   "safety": [
