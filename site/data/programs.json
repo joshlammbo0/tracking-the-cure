@@ -189,16 +189,16 @@
    "my_commentary": null,
    "news": [
     {
-     "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-     "outlet": "CRISPR Medicine News",
-     "date": "2026-11-03",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-    },
-    {
      "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
      "outlet": "Denkstrom",
      "date": "2026-11-18",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUsyRG90dWE5LThabXpHRmktaWtCeUMxUWxWVmdYdnFiMnVWSUxyVXNVV2pGbXVlUnBnNlFLU09oYm84ZXRqd1RuTkN0SE5hV3Y5Z2JESFlwY2tLU0tnbVVUcm42d2VkcHlGYk4taUFsU2xXa1JQMV9GMWtnSFRnQlNnMmJBbnhzYjNF?oc=5"
+    },
+    {
+     "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
+     "outlet": "CRISPR Medicine News",
+     "date": "2026-11-03",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
     },
     {
      "title": "Vertex Pharmaceuticals Q3 Earnings Call Highlights",
@@ -648,11 +648,7 @@
    "reality_check": "It's a small, open-label study that still requires immunosuppression. The device only becomes a cure platform if a renewable cell source and immune protection work.",
    "next_catalyst": {
     "label": "Registry-listed study completion",
-    "date": "2026-10-31",
-    "date_precision": "registry",
-    "registry_date": "2026-10",
-    "nct_id": "NCT03513939",
-    "registry_date_type": "ESTIMATED"
+    "date": null
    },
    "sources": [
     {
@@ -1688,16 +1684,16 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3I5c0c5d09LZG9RWWJYeFBmU0RUckFDb29rZDYyRHhWZEdGRXFpOHlfcWt1MEVQU3hxTXZKZldaaVpWbHd4YUFYR21vTmRjYWYtY1U5MU0yb3BwemZHU3hNbW5xS0s5dFkwTExkV0xqVDVtMFhNYmZvM09nYzhESmZlaXVHNXE3UWo4ZUlZRGh4M20yOGlaa0dQNUdfT1lGY1FnMDhiOWh3ejZh?oc=5"
     },
     {
-     "title": "Tirzepatide may improve kidney health for youths with type 2 diabetes",
-     "outlet": "Healio",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5"
-    },
-    {
      "title": "What the gut says about tirzepatide and semaglutide",
      "outlet": "Medical Xpress",
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5"
+    },
+    {
+     "title": "Tirzepatide may improve kidney health for youths with type 2 diabetes",
+     "outlet": "Healio",
+     "date": "2026-12-24",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5"
     }
    ]
   },
@@ -2423,16 +2419,16 @@
   ],
   "vertex-vx017": [
    {
-    "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-    "outlet": "CRISPR Medicine News",
-    "date": "2026-11-03",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-   },
-   {
     "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
     "outlet": "Denkstrom",
     "date": "2026-11-18",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUsyRG90dWE5LThabXpHRmktaWtCeUMxUWxWVmdYdnFiMnVWSUxyVXNVV2pGbXVlUnBnNlFLU09oYm84ZXRqd1RuTkN0SE5hV3Y5Z2JESFlwY2tLU0tnbVVUcm42d2VkcHlGYk4taUFsU2xXa1JQMV9GMWtnSFRnQlNnMmJBbnhzYjNF?oc=5"
+   },
+   {
+    "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
+    "outlet": "CRISPR Medicine News",
+    "date": "2026-11-03",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
    },
    {
     "title": "Vertex Pharmaceuticals Q3 Earnings Call Highlights",
@@ -2578,16 +2574,16 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3I5c0c5d09LZG9RWWJYeFBmU0RUckFDb29rZDYyRHhWZEdGRXFpOHlfcWt1MEVQU3hxTXZKZldaaVpWbHd4YUFYR21vTmRjYWYtY1U5MU0yb3BwemZHU3hNbW5xS0s5dFkwTExkV0xqVDVtMFhNYmZvM09nYzhESmZlaXVHNXE3UWo4ZUlZRGh4M20yOGlaa0dQNUdfT1lGY1FnMDhiOWh3ejZh?oc=5"
    },
    {
-    "title": "Tirzepatide may improve kidney health for youths with type 2 diabetes",
-    "outlet": "Healio",
-    "date": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5"
-   },
-   {
     "title": "What the gut says about tirzepatide and semaglutide",
     "outlet": "Medical Xpress",
     "date": "2026-12-01",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41TW9yMEV4NkxZX2IzS3BLQjRxWDh4MEk3ZEJGeDBQQmw1b2g4ZGhaSHV2U3cweldpOVV5a2lUdzA2X2x3OWpFWmZjNXFjYThPbnY4U0xCTHd1OHotd3o1Uld5STVGLVZ0ZGpLVFNKV1JRcW5Zb2d5eXMxcw?oc=5"
+   },
+   {
+    "title": "Tirzepatide may improve kidney health for youths with type 2 diabetes",
+    "outlet": "Healio",
+    "date": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5"
    }
   ],
   "semaglutide-adjust-t1d": [
