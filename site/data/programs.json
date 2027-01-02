@@ -189,12 +189,6 @@
    "my_commentary": null,
    "news": [
     {
-     "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-     "outlet": "CRISPR Medicine News",
-     "date": "2026-11-03",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-    },
-    {
      "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
      "outlet": "Denkstrom",
      "date": "2026-11-18",
@@ -205,6 +199,12 @@
      "outlet": "Breakthrough T1D",
      "date": "2026-12-15",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEk1UGliSXBoaDBzc3VOVldpa2w1S0lpNzk4eENRbXlvdGtVUU9pTk1QdTFtMENFQnZjTWxHM0U0NVBDN3BHcjJXLWRtNnlONVRPUW5oQXE0eHRpTEIwbFUtdFc2RlF6U2RxTVBzNUJpbG9YU0FGaEgwY3Qtckh4VF94RmtZQXl6Q25MeHdXY3BwTS10WkNLdEh3?oc=5"
+    },
+    {
+     "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
+     "outlet": "The Globe and Mail",
+     "date": "2026-12-27",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZy1XbGNYTlRYcXJsQm5VcWYwa3hZZ01hU3lmZjJBZTlXT3ZxMmp4dVdOVlJhU2trTnBic2xtdkpnYnZHVmlaeEgybU9HNmJ6UWJiajRPZ1doQW5CaDdBcy1PS0RqcHdUMzZ3WjdLWXRjUWloS2lnSkVJMk5CeWpBMHBFQVluekY2MktxX28tTlpKZkdJU3psQm9TTXdyM2JfeVA1WkZkNHZ3QmlTaXlNTFVYdEkyM3ZubXo1ZURJUUhBUXFMOC1VVjVkTjZES2REdi1NRVZmWEpYNlotZzVwSm5uUG5JczI1YUFWcXBHQm5nTHR2OW9Gb3BGbkUxSDJDbmEyaXl1N1V0WlV5TThUMkltTHFEVjU1?oc=5"
     }
    ]
   },
@@ -1429,6 +1429,12 @@
      "outlet": "Diabetes In Control",
      "date": "2026-12-01",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRPbk1YZEdrcjZxbHNySzNkY3NEWGtUcm1zb0NOdGRvUXBxZjg1NUVpSzE0WXI1NzlhajNCNnRuWWRLUnkxcXJlX3l0Q0ZqbWdiTkk1cnQtX3FnWWNUMGRtV1N2eTRVNEtIRkVuNzMzOW9DQXY0bmFWZHRjS0FjN1BDN0d1ZXc?oc=5"
+    },
+    {
+     "title": "Diabetic Macular Edema Treatment Response: Is It Failing?",
+     "outlet": "Diabetes In Control",
+     "date": "2026-11-24",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeW5HYTdXOEZGMjJYSXBjOHpKMGx6NnRidlJYaXpVMUh0QnBOSFRNcUNseGhtQXNxYUZmdUhWWDVFUU9DTGpmZFFlUmxFNG9sTzdDdWdjZG1zOFpLRDg4Q1EtVDRjV0RoWlkyNUZKRDNhbWh6dXlSVVBKOW0yNFFNMmNB?oc=5"
     }
    ]
   },
@@ -2419,12 +2425,6 @@
   ],
   "vertex-vx017": [
    {
-    "title": "Press Release Service: Vertex Reports Third Quarter 2026 Financial Results",
-    "outlet": "CRISPR Medicine News",
-    "date": "2026-11-03",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaktySzAyeVBqd0VnMHhVUFhSdm45dXFxWk15ZTFwaFN3amF6cWl0SEhjOFc4bUZNc0JJZUxGZER0enc0bmt1UG11WUg0REVJMXNFek5xQ0IwSGFLekw3eVUxSXF4YXpoVFJOOHo3YW44TzZCV0k2ZUZCQThsUFBBY2JSYUcyc3ZreFNBcmhiVm1UNlFXWE9uRnlINzZxOGpscWxSNXJVdWVZSWxrSE9z?oc=5"
-   },
-   {
     "title": "After stem cell therapy: 10 of 12 without insulin | Good News",
     "outlet": "Denkstrom",
     "date": "2026-11-18",
@@ -2435,6 +2435,12 @@
     "outlet": "Breakthrough T1D",
     "date": "2026-12-15",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMEk1UGliSXBoaDBzc3VOVldpa2w1S0lpNzk4eENRbXlvdGtVUU9pTk1QdTFtMENFQnZjTWxHM0U0NVBDN3BHcjJXLWRtNnlONVRPUW5oQXE0eHRpTEIwbFUtdFc2RlF6U2RxTVBzNUJpbG9YU0FGaEgwY3Qtckh4VF94RmtZQXl6Q25MeHdXY3BwTS10WkNLdEh3?oc=5"
+   },
+   {
+    "title": "Vertex Is Building 5 Potential Billion-Dollar Drug Franchises. Here's Why Investors Should Pay Attention.",
+    "outlet": "The Globe and Mail",
+    "date": "2026-12-27",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZy1XbGNYTlRYcXJsQm5VcWYwa3hZZ01hU3lmZjJBZTlXT3ZxMmp4dVdOVlJhU2trTnBic2xtdkpnYnZHVmlaeEgybU9HNmJ6UWJiajRPZ1doQW5CaDdBcy1PS0RqcHdUMzZ3WjdLWXRjUWloS2lnSkVJMk5CeWpBMHBFQVluekY2MktxX28tTlpKZkdJU3psQm9TTXdyM2JfeVA1WkZkNHZ3QmlTaXlNTFVYdEkyM3ZubXo1ZURJUUhBUXFMOC1VVjVkTjZES2REdi1NRVZmWEpYNlotZzVwSm5uUG5JczI1YUFWcXBHQm5nTHR2OW9Gb3BGbkUxSDJDbmEyaXl1N1V0WlV5TThUMkltTHFEVjU1?oc=5"
    }
   ],
   "celltrans-lantidra": [
@@ -2550,6 +2556,12 @@
     "outlet": "Diabetes In Control",
     "date": "2026-12-01",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczRPbk1YZEdrcjZxbHNySzNkY3NEWGtUcm1zb0NOdGRvUXBxZjg1NUVpSzE0WXI1NzlhajNCNnRuWWRLUnkxcXJlX3l0Q0ZqbWdiTkk1cnQtX3FnWWNUMGRtV1N2eTRVNEtIRkVuNzMzOW9DQXY0bmFWZHRjS0FjN1BDN0d1ZXc?oc=5"
+   },
+   {
+    "title": "Diabetic Macular Edema Treatment Response: Is It Failing?",
+    "outlet": "Diabetes In Control",
+    "date": "2026-11-24",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeW5HYTdXOEZGMjJYSXBjOHpKMGx6NnRidlJYaXpVMUh0QnBOSFRNcUNseGhtQXNxYUZmdUhWWDVFUU9DTGpmZFFlUmxFNG9sTzdDdWdjZG1zOFpLRDg4Q1EtVDRjV0RoWlkyNUZKRDNhbWh6dXlSVVBKOW0yNFFNMmNB?oc=5"
    }
   ],
   "golimumab-t1d": [
